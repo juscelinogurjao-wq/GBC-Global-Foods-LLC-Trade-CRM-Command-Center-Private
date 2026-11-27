@@ -1,0 +1,6 @@
+{
+  "name": "GBC Global Foods LLC — Trade & CRM Command Center",
+  "description": "Plataforma executiva de gestão comercial, radar de follow-up, simulação de cargas (FCL) e extração inteligente de negociações para exportação de proteínas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
